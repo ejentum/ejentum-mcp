@@ -5,7 +5,7 @@
 [![Node](https://img.shields.io/node/v/ejentum-mcp.svg)](https://nodejs.org)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.ejentum%2Fejentum--mcp-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.ejentum/ejentum-mcp)
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-320--Trap%20Benchmark-FFD21E)](https://huggingface.co/datasets/ejentum/adversarial-systems-engineering-traps)
-[![StackShare](https://img.shields.io/badge/StackShare-%2341%20Agent%20Platforms-06AC38)](https://stackshare.io/ejentum)
+[![StackShare](https://img.shields.io/badge/StackShare-%2324%20Agent%20Platforms-06AC38)](https://stackshare.io/ejentum)
 [![Glama score](https://glama.ai/mcp/servers/ejentum/ejentum-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ejentum/ejentum-mcp)
 [![Last commit](https://img.shields.io/github/last-commit/ejentum/ejentum-mcp.svg)](https://github.com/ejentum/ejentum-mcp/commits/main)
 
