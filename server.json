@@ -1,17 +1,31 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ejentum/ejentum-mcp",
+  "title": "Ejentum",
   "description": "Reasoning, code, anti-deception, memory harness MCP tools. Stdio or HTTPS api.ejentum.com/mcp",
+  "websiteUrl": "https://ejentum.com",
+  "icons": [
+    {
+      "src": "https://ejentum.com/logo.webp",
+      "mimeType": "image/webp",
+      "sizes": ["128x128"]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/ejentum/ejentum-mcp/main/assets/logo_128.png",
+      "mimeType": "image/png",
+      "sizes": ["128x128"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/ejentum/ejentum-mcp",
     "source": "github"
   },
-  "version": "0.2.2",
+  "version": "0.2.3",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "ejentum-mcp",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "transport": {
         "type": "stdio"
       },
