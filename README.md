@@ -8,6 +8,8 @@
 [![StackShare](https://img.shields.io/badge/StackShare-%2324%20Agent%20Platforms-06AC38)](https://stackshare.io/ejentum)
 [![Glama score](https://glama.ai/mcp/servers/ejentum/ejentum-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ejentum/ejentum-mcp)
 [![Last commit](https://img.shields.io/github/last-commit/ejentum/ejentum-mcp.svg)](https://github.com/ejentum/ejentum-mcp/commits/main)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ejentum-ejentum-mcp-4254ee19/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ejentum-ejentum-mcp-4254ee19)
+
 
 MCP server that improves LLM reasoning on complex, multi-step, or multi-constraint tasks and enforces deterministic pre-execution tool boundaries. Before the agent generates, it calls one of eight tools to retrieve a *cognitive operation*: a structured procedure (numbered steps with the failure pattern to refuse and a falsification test) paired with an executable reasoning topology (a DAG of those steps with decision gates, parallel branches, bounded loops, meta-cognitive exits, and escape paths). The agent reads both layers before producing its response.
 
